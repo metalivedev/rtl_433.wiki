@@ -1,6 +1,6 @@
 Obviously forked from merbanan.
 
-Gonna try to make it work with IBS-P01R
+Gonna try to make it work with InkBird IBS-P01R (already supports acurite 592TXR / 06002)
 
 Found these that might help
 * https://gitmemory.com/issue/merbanan/rtl_433/1462/768686652
